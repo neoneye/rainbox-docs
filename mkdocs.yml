@@ -1,0 +1,54 @@
+# Read by Zensical, and by MkDocs with Material, which it succeeds.
+site_name: RainBox
+site_description: How to install and use RainBox, a personal assistant that runs on local models.
+site_url: https://neoneye.github.io/rainbox/documentation/
+repo_url: https://github.com/neoneye/rainbox-code
+repo_name: neoneye/rainbox-code
+edit_uri: https://github.com/neoneye/rainbox-docs/edit/main/docs/
+copyright: MIT license
+
+nav:
+  - Welcome: index.md
+  - This documentation: about.md
+
+theme:
+  name: material
+  font: false   # the reader's own fonts; nothing is fetched from Google
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.magiclink
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
