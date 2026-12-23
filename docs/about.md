@@ -55,3 +55,11 @@ GitHub gives each repository one site, and the address `/rainbox/` belongs to th
 once, start the workflow "Pages" by hand in that repository.
 
 A push to this repository only checks that the documentation builds (`.github/workflows/check.yml`).
+
+## Google Analytics
+
+The published site counts visits with Google Analytics (`G-2F6NE7JWTR`): the page loads it from a short script in the
+head of its `index.html`, the documentation from `docs/javascripts/analytics.js`. Both load it only when the address is
+`neoneye.github.io` and the browser is not driven by a test or a script, so it stays off with the local server, in a page
+opened from disk, and in a copy published under another account. A custom domain would have to be added to both checks.
+RainBox itself does not use it.

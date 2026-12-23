@@ -14,7 +14,7 @@ nav:
 
 theme:
   name: material
-  font: false   # the reader's own fonts; nothing is fetched from Google
+  font: false   # the reader's own fonts, not fetched from Google
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
@@ -44,6 +44,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/screenshots.js
+  - javascripts/analytics.js   # Google Analytics; it switches itself off anywhere but the published site
 
 markdown_extensions:
   - admonition
