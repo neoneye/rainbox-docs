@@ -1,0 +1,110 @@
+/* The page Screenshots: a picture with its description beside it, and below it where there is no room. */
+.md-typeset .screenshot {
+  margin: 1.5rem 0 2.5rem;
+}
+
+.md-typeset .screenshot img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.2rem;
+}
+
+.md-typeset .screenshot h3 {
+  margin-top: 0;
+}
+
+@media screen and (min-width: 60em) {
+  .md-typeset .screenshot {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: 1.2rem;
+  }
+
+  .md-typeset .screenshot > p:first-child {
+    grid-row: 1 / span 2;
+    margin: 0;
+  }
+
+  .md-typeset .screenshot > p:last-child {
+    margin-top: 0;
+  }
+}
+
+.screenshot__open {
+  display: block;
+  width: 100%;
+  cursor: zoom-in;
+}
+
+/* The large view, made by javascripts/screenshots.js. */
+.screenshot-viewer {
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  border: 0;
+  border-radius: 0.3rem;
+}
+
+.screenshot-viewer::backdrop {
+  background: rgb(0 0 0 / 75%);
+}
+
+.screenshot-viewer img {
+  display: block;
+  width: auto;
+  max-width: 96vw;
+  height: auto;
+  max-height: calc(96vh - 6rem);
+  margin: 0 auto;
+}
+
+.screenshot-viewer__bar {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  width: 0;
+  min-width: 100%;
+  padding: 0.5rem 0.8rem;
+  box-sizing: border-box;
+}
+
+.screenshot-viewer__text {
+  flex: 1;
+}
+
+.screenshot-viewer .screenshot-viewer__text p {
+  margin: 0;
+}
+
+.screenshot-viewer button {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.2rem;
+}
+
+@media screen and (max-width: 45em) {
+  .screenshot-viewer__bar {
+    flex-wrap: wrap;
+  }
+
+  .screenshot-viewer__text {
+    flex-basis: 100%;
+    order: -1;
+  }
+
+  .screenshot-viewer [data-close] {
+    margin-left: auto;
+  }
+}
+
+.screenshot-viewer button:disabled {
+  cursor: default;
+  opacity: 0.3;
+}

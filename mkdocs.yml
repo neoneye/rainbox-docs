@@ -9,6 +9,7 @@ copyright: MIT license
 
 nav:
   - Welcome: index.md
+  - Screenshots: screenshots/index.md
   - This documentation: about.md
 
 theme:
@@ -37,6 +38,12 @@ theme:
 
 plugins:
   - search
+
+extra_css:
+  - stylesheets/screenshots.css
+
+extra_javascript:
+  - javascripts/screenshots.js
 
 markdown_extensions:
   - admonition
