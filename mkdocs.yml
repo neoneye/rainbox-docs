@@ -9,6 +9,14 @@ copyright: MIT license
 
 nav:
   - Welcome: index.md
+  - What RainBox is: what-is-rainbox.md
+  - Limitations: limitations.md
+  - Where your data goes: privacy.md
+  - Getting started:
+      - Install: getting-started/install.md
+      - Your first chat: getting-started/first-chat.md
+      - Set up the assistant: getting-started/assistant.md
+      - Tell it about yourself: getting-started/about-you.md
   - Screenshots: screenshots/index.md
   - This documentation: about.md
 
